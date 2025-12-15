@@ -1,0 +1,10 @@
+[
+  {
+    "username": "admin",
+    "password": "scrypt:32768:8:1$jinMmFiR4MEZJx6i$28668153795cc33b8da93283a053a1399a9cae5c1b28718511437826fc9ee15c539112a6df3cc9f5cfe07aba5a7bdb7a28f5545d019f7484f051e253c887470b"
+  },
+  {
+    "username": "Wildan",
+    "password": "scrypt:32768:8:1$PJwb9LSNIdi1eClZ$6fd49b46b3d34391a746f13e881f24568e82f47b243cbeb96b12bfd68b96980aa457d91d14eced1593ff1a5c2be913f22c179817b72aa8db53df4bebe647b104"
+  }
+]
